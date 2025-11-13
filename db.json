@@ -1,0 +1,89 @@
+{
+  "biodata": {
+    "nama": "Asthried Wuisan",
+    "asal": "Manado, Sulawesi Utara",
+    "studi": "Informatika",
+    "fakultas": "Fakultas Ilmu Komputer, Universitas Klabat",
+    "ketertarikan": ["Desain Grafis", "Frontend Development"],
+    "tools_favorit": ["React", "Tailwind CSS"]
+  },
+
+  "listTools": [
+    {
+      "id": 1,
+      "gambar": "/assets/tools/reactjs.png",
+      "nama": "Visual Studio Code",
+      "ket": "Code Editor"
+    },
+    {
+      "id": 2,
+      "gambar": "/assets/tools/reactjs.png",
+      "nama": "React JS",
+      "ket": "Framework"
+    },
+    {
+      "id": 3,
+      "gambar": "/assets/tools/nextjs.png",
+      "nama": "Next JS",
+      "ket": "Framework"
+    },
+    {
+      "id": 4,
+      "gambar": "/assets/tools/tailwind.png",
+      "nama": "Tailwind CSS",
+      "ket": "Framework"
+    },
+    {
+      "id": 5,
+      "gambar": "/assets/tools/bootstrap.png",
+      "nama": "Bootstrap",
+      "ket": "Framework"
+    },
+    {
+      "id": 6,
+      "gambar": "/assets/tools/js.png",
+      "nama": "Javascript",
+      "ket": "Language"
+    }
+  ],
+
+  "listProyek": [
+    {
+      "id": 1,
+      "gambar": "/public/assets/proyek/website.png",
+      "nama": "Website Portfolio",
+      "desk": "Website Portfolio biodata dan skill sederhana tapi keren.",
+      "tools": ["HTML", "CSS", "Javascript", "AOS"]
+    },
+    {
+      "id": 2,
+      "gambar": "/public/assets/proyek/sertifikat.png",
+      "nama": "Sertifikat",
+      "desk": "Sertifikat custom yang sederhana dan elegan"
+    },
+    {
+      "id": 3,
+      "gambar": "/public/assets/proyek/backdrop.png",
+      "nama": "Backdrop / Banner",
+      "desk": "Backdrop profesional dengan komposisi warna dan tipografi yang selaras dengan tema acara."
+    },
+    {
+      "id": 4,
+      "gambar": "/public/assets/proyek/kaos.png",
+      "nama": "Desain Kaos",
+      "desk": "Desain kaos kreatif dengan gaya modern dan identitas visual yang kuat, cocok untuk komunitas atau acara."
+    },
+    {
+      "id": 5,
+      "gambar": "public/assets/proyek/poster.png",
+      "nama": "Desain Kaos",
+      "desk": "Desain poster modern dan informatif untuk mempromosikan acara dengan visual yang menarik."
+    },
+    {
+      "id": 6,
+      "gambar": "/public/assets/proyek/blindbox.png",
+      "nama": "Template Hadiah",
+      "desk": "esain template misterius dan menarik yang menampilkan elemen kejutan khas konsep blindbox."
+    }
+  ]
+}
